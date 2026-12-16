@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/craigew/cimd-38960@main/cimd.json", "client_name": "i38960-cimd", "redirect_uris": ["https://www.freshmile.com/cb"], "grant_types": ["authorization_code"], "token_endpoint_auth_method": "none"}
