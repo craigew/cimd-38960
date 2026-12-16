@@ -1,1 +1,1 @@
-{"client_id": "https://craigew.github.io/cimd-38960/cimd.json", "client_name": "i38960-cimd", "redirect_uris": ["https://www.freshmile.com/cb"], "grant_types": ["authorization_code"], "token_endpoint_auth_method": "none"}
+{"note":"temporary CIMD test artifact for authorized pentest 38960 - cleanup pending (token lacks delete_repo scope)"}
